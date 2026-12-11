@@ -77,7 +77,6 @@ if ( ! function_exists('url_req')) {
         //Send header - auth
         if ($user!=false && $pass!=false) {
             $auth = base64_encode($user.":".$pass);
-            /*#*/log_message('error', 'auth '.$auth);
             @fputs($file, "Authorization: Basic ".$auth."\r\n");
         }
 
