@@ -3,7 +3,7 @@ untermStrich REST Import Tool
 
 Ein Import Tool um die REST Schnittstelle von untermStich für Beginn/Ende Zeiten anzusprechen.
 Sie benötigen ein installiertes und aktiviertes untermStrich ab Version X4.
-http://www.untermstrich.com/
+[https://www.untermstrich.com/](https://www.untermstrich.com/)
 
 Die Schnittstelle ist hier im Detail beschrieben:
 https://webservices.untermstrich.com/h4/rest:start_end_time
